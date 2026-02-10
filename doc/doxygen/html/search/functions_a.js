@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['verificarpermisos_0',['verificarPermisos',['../class_autor_model.html#ad25d00482a0ca7b5b7606b1a50b4f768',1,'AutorModel\\verificarPermisos()'],['../class_configuracion_model.html#ad25d00482a0ca7b5b7606b1a50b4f768',1,'ConfiguracionModel\\verificarPermisos()'],['../class_editorial_model.html#ad25d00482a0ca7b5b7606b1a50b4f768',1,'EditorialModel\\verificarPermisos()'],['../class_estudiantes_model.html#ad25d00482a0ca7b5b7606b1a50b4f768',1,'EstudiantesModel\\verificarPermisos()'],['../class_libros_model.html#ad25d00482a0ca7b5b7606b1a50b4f768',1,'LibrosModel\\verificarPermisos()'],['../class_materia_model.html#ad25d00482a0ca7b5b7606b1a50b4f768',1,'MateriaModel\\verificarPermisos()'],['../class_prestamos_model.html#ad25d00482a0ca7b5b7606b1a50b4f768',1,'PrestamosModel\\verificarPermisos()'],['../class_usuarios_model.html#ad25d00482a0ca7b5b7606b1a50b4f768',1,'UsuariosModel\\verificarPermisos()']]]
+];

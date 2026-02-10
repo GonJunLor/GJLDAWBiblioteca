@@ -38,7 +38,7 @@
                     <button class="btn btn-primary btn-block" type="submit"><i class="fa fa-sign-in fa-lg fa-fw"></i>Login</button>
                 </div>
             </form>
-        </div>
+        </div>      
     </section>
     <!-- Essential javascripts for application to work-->
     <script src="<?php echo base_url; ?>Assets/js/jquery-3.6.0.min.js"></script>
