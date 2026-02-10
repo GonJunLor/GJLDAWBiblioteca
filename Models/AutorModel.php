@@ -1,4 +1,14 @@
 <?php
+/**
+ * Clase que representa un Autor.
+ * * Comentario de prueba para el examen 2 de la asignatura despliege de aplicaciones web. 
+ * Esto es la descripción detallada.
+ * 
+ * @package App\Models
+ * @author Gonzalo Junquera Lorenzo
+ * @since 10/02/2026
+ * @version 1.0
+ */
 class AutorModel extends Query
 {
     public function __construct()
