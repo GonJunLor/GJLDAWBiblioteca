@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['_5f_5fconstruct_0',['__construct',['../class_autor_model.html#a095c5d389db211932136b53f25f39685',1,'AutorModel\\__construct()'],['../class_configuracion_model.html#a095c5d389db211932136b53f25f39685',1,'ConfiguracionModel\\__construct()'],['../class_editorial_model.html#a095c5d389db211932136b53f25f39685',1,'EditorialModel\\__construct()'],['../class_estudiantes_model.html#a095c5d389db211932136b53f25f39685',1,'EstudiantesModel\\__construct()'],['../class_home_model.html#a095c5d389db211932136b53f25f39685',1,'HomeModel\\__construct()'],['../class_libros_model.html#a095c5d389db211932136b53f25f39685',1,'LibrosModel\\__construct()'],['../class_materia_model.html#a095c5d389db211932136b53f25f39685',1,'MateriaModel\\__construct()'],['../class_prestamos_model.html#a095c5d389db211932136b53f25f39685',1,'PrestamosModel\\__construct()'],['../class_usuarios_model.html#a095c5d389db211932136b53f25f39685',1,'UsuariosModel\\__construct()']]]
+];
