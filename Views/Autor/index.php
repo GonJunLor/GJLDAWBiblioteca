@@ -73,4 +73,8 @@
         </div>
     </div>
 </div>
+<footer>
+    <a href="doc/doxygen/html/index.html">Documentacion en doxygen</a>
+    <a href="doc/phpdoc/index.html">Codumentacion en phpdoc</a>
+</footer>
 <?php include "Views/Templates/footer.php"; ?>
